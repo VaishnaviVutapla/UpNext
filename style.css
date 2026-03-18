@@ -1,0 +1,151 @@
+/* ===== General Page Styles ===== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f0f0f;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+/* ===== Logo & Tagline ===== */
+.logo {
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  color: #aaa;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+/* ===== Buttons ===== */
+.start-btn {
+  padding: 14px 28px;
+  font-size: 1rem;
+  background: linear-gradient(135deg, #6c63ff, #8b7bff);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  display: block;
+  margin: 30px auto 0;
+}
+
+.start-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(108, 99, 255, 0.5);
+}
+
+/* ===== Quiz Styles ===== */
+#quiz-container h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.option-btn {
+  display: inline-block;
+  width: 140px;
+  margin: 10px;
+  padding: 20px;
+  font-size: 1.2rem;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option-btn:hover {
+  background: #6c63ff;
+  transform: scale(1.05);
+}
+
+/* ===== Roadmap Page ===== */
+.roadmap-page #roadmap-container h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.roadmap-page h3 {
+  font-size: 1.3rem;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #aaa;
+}
+
+.roadmap-page ul {
+  text-align: left;
+  padding-left: 20px;
+}
+
+.roadmap-page li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+/* ===== Chatbot Styles ===== */
+#chatbot-container {
+  margin-top: 40px;
+  text-align: left;
+}
+
+#chat-window {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  height: 250px;
+  overflow-y: auto;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.message {
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  max-width: 80%;
+}
+
+.user-msg {
+  background: #6c63ff;
+  color: white;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.bot-msg {
+  background: #333;
+  color: white;
+  align-self: flex-start;
+  margin-right: auto;
+}
+
+#chat-input {
+  width: 75%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #111;
+  color: white;
+}
+
+#chatbot-container button.start-btn {
+  width: 20%;
+  margin-left: 5px;
+  padding: 10px;
+}

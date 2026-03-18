@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UpNext Roadmap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="roadmap-page">
+  <div class="container">
+    <h1 class="logo">Your Career Roadmap</h1>
+
+    <!-- Roadmap content will be injected here by roadmap.js -->
+    <div id="roadmap-container"></div>
+
+    <!-- AI Mentor Chatbot -->
+    <div id="chatbot-container">
+      <h3>Ask your AI Mentor</h3>
+      <div id="chat-window"></div>
+      <input type="text" id="chat-input" placeholder="Type your question..." />
+      <button class="start-btn" onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script src="roadmap.js"></script>
+</body>
+</html>
